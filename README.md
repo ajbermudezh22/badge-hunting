@@ -1,3 +1,3 @@
 # badge-hunting
 
-Getting that batch
+Getting that batch, 2 attempt
